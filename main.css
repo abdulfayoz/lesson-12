@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: sans-serif;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+     background-color: #74c69d;
+     padding: 24px 4rem;
+     margin-top: 20px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.links{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.ter{
+   text-align: center;
+   margin-top: 60px;
+   padding: 0 4rem;
+}
+.ter h5{
+text-transform: uppercase;
+color: #74c69d;
+letter-spacing: 5px;
+}
+.ter h1{
+font-weight: 700;
+font-size: 40px;
+line-height: 125%;
+letter-spacing: 0px;
+text-align: center;
+color: #000000;
+margin-top: 15px;
+}
+.ter p{
+font-weight: 400;
+font-size: 20px;
+line-height: 125%;
+letter-spacing: 0px;
+text-align: center;
+color: #000000;
+margin-top: 16px;
+}
+.wer{
+       display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 55px;
+    padding: 130px ;
+}
+.yt button{
+font-weight: 400;
+font-size: 20px;
+line-height: 125%;
+letter-spacing: 0px;
+align-items: center;
+border-radius: 5px;
+background: #000000;
+color: white;
+margin-left: 700px;
+}
+footer{
+    background-color: #74c69d;
+    align-items: center;
+    padding: 0px 4rem;
+    margin-top: 30px;
+}
+.f p{
+font-weight: 400;
+font-size: 20px;
+line-height: 125%;
+letter-spacing: 0px;
+text-align: right;
+color: #fff;
+margin-top: -20px;
+align-items: center;
+
+}
+.f img{
+    margin-top: 70px;
+}
+.h{
+    display: none;
+}
+@media(max-width:768px){
+     .links{
+        display: none;
+     } 
+     .h{
+        display: block;
+     }
+      img{
+         width: 100%; 
+         height: auto;
+     }            
+     .wer{
+      display: grid;
+      gap: 50px;
+      margin-left: -5px;
+      grid-template-columns: repeat(1,1fr);
+      margin-top: 100px;
+      padding: 55px;
+ 
+
+     }
+     footer{
+        justify-content: center;
+        gap: 30px;
+     }
+}
+@media(max-wudth:1100px){
+    img{
+   width: 200px;        
+    }
+}
